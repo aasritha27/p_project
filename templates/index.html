@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Police Complaint Filing</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="page-bg">
+
+    <!-- glowing dots -->
+    <span class="bg-dot d1"></span>
+    <span class="bg-dot d2"></span>
+    <span class="bg-dot d3"></span>
+
+    <!-- moving wave -->
+    <span class="bg-wave"></span>
+
+    <!-- moving circles -->
+    <span class="floating-circle c1"></span>
+    <span class="floating-circle c2"></span>
+    <span class="floating-circle c3"></span>
+
+    <!-- moving tech lines -->
+    <span class="floating-line l1"></span>
+    <span class="floating-line l2"></span>
+
+</div>
+
+<div class="container">
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="badge">
+            🚔
+        </div>
+        <div class="hero-text">
+            <h1>AI Police Complaint Filing System</h1>
+            <p class="subtitle">Official · Secure · Multilingual Support</p>
+        </div>
+    </header>
+
+    <!-- Slideshow -->
+    <section class="slideshow-box">
+
+        <div class="slide active">
+            <h2>About Us</h2>
+            <p>This AI system helps generate official police complaints instantly.</p>
+        </div>
+
+        <div class="slide">
+            <h2>Why Choose Us?</h2>
+            <p>Fast complaint creation, multilingual support, urgent complaint detection.</p>
+        </div>
+
+        <div class="slide">
+            <h2>Secure Filing</h2>
+            <p>Your complaint details are processed safely and formatted professionally.</p>
+        </div>
+
+    </section>
+
+    <!-- Complaint Form -->
+    <main class="main-card">
+        <form class="complaint-form" action="/generate" method="POST">
+
+            <div class="form-group">
+                <textarea
+                    id="complaint"
+                    name="complaint"
+                    placeholder="Type your complaint here..."
+                    required></textarea>
+            </div>
+
+            <button class="btn-primary" type="submit">
+                🚔 Generate Complaint
+            </button>
+
+        </form>
+    </main>
+
+    <!-- Info Section -->
+    <section class="info-glass">
+
+        <div class="info-left">
+            <h2>About this Service</h2>
+
+            <p>
+                AI-assisted complaint composer that produces a formal ready-to-file letter.
+            </p>
+
+            <ul class="features">
+                <li> Secure & Confidential</li>
+                <li> Telugu / Hindi / English</li>
+                <li> Printable Formal Letter</li>
+                <li> Category Suggestions</li>
+            </ul>
+        </div>
+
+        <aside class="contact-card">
+            <h3>Contact Police Department</h3>
+
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Email:</strong> contact@centralpolice.gov.in</p>
+            <p><strong>Address:</strong> Central City Police HQ</p>
+            <p><strong>Emergency:</strong> 112</p>
+
+        </aside>
+
+    </section>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
